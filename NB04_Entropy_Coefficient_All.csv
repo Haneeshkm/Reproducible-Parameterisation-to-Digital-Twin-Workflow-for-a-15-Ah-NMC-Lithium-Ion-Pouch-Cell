@@ -1,0 +1,10 @@
+SoC_mid_pct,S_mV_K,sigma_S_mV_K,method,source
+34.900000,0.000000,0.000000,direct regression,DB-verified Sample 1
+48.560000,0.081390,0.008930,consecutive-pair,Sample 2
+54.000000,0.062330,0.006160,consecutive-pair,Sample 2
+59.460000,-0.155490,0.006610,consecutive-pair,Sample 2
+64.860000,0.038910,0.008300,consecutive-pair,Sample 2
+70.270000,0.007920,0.006910,consecutive-pair,Sample 2
+75.710000,-0.024230,0.005060,consecutive-pair,Sample 2
+81.140000,0.176930,0.010330,consecutive-pair,Sample 2
+94.800000,-0.064706,0.002188,direct regression,DB-verified Sample 1

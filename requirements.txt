@@ -1,0 +1,12 @@
+# Core scientific stack — pinned to the versions used to produce the published
+# results (Python 3.13.1). Loosen only if your environment requires it.
+numpy==2.2.2
+pandas==2.3.3
+scipy==1.15.1
+matplotlib==3.10.0
+
+# Reading the Neware .xlsx exports
+openpyxl>=3.1
+
+# To open and run the notebooks
+jupyterlab>=4.0

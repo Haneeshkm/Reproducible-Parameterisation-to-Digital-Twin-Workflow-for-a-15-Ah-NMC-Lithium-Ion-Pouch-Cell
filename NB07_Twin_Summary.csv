@@ -1,0 +1,2 @@
+EKF_init_offset_pct,conv_time_min,SoC_RMSE_postconv_pct,Voltage_RMSE_mV,SoC_final_EKF_pct,SoC_final_CC_pct,peak_dT_irrev_K,fade_rate_min_pct_cy,fade_rate_max_pct_cy,EOL_cycles_indicative_min,EOL_cycles_indicative_max
+-12.0,0.0,1.469,32.87,72.0,73.9,0.662,0.0167,0.0599,334,1198

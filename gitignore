@@ -1,0 +1,20 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Large raw data — distributed on request / via Zenodo, not committed
+data/raw/
+
+# Optional: keep generated figures out of version control if you prefer
+# figures/
